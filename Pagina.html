@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeoSpace</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    text-align: center;
+}
+header {
+    padding: 25px;
+    background: #151d35;
+    font-size: 25px;
+    font-weight: bold;
+}
+main {
+    padding: 100px 20px;
+}
+h1 {
+    font-size: 55px;
+    color: #64e8ff;
+}
+p {
+    color: #b9c5df;
+    font-size: 18px;
+}
+button {
+    padding: 14px 30px;
+    background: #64e8ff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #64e8ff;
+}
+#mensaje {
+    margin-top: 25px;
+    color: #64e8ff;
+}
+footer {
+    padding: 20px;
+    color: #75809a;
+}
+</style>
+</head>
+<body>
+
+<header>🚀 NEOSPACE</header>
+
+<main>
+    <h1>Explora el futuro</h1>
+    <p>La tecnología comienza con una idea.</p>
+    <button onclick="cambiar()">Descubrir</button>
+    <h3 id="mensaje"></h3>
+</main>
+
+<footer>© 2026 NeoSpace | Todos los derechos reservados</footer>
+
+<script>
+function cambiar() {
+    document.getElementById("mensaje").textContent =
+    "¡El futuro está en tus manos! ✨";
+}
+</script>
+
+</body>
+</html>
